@@ -1,0 +1,2 @@
+3Guofeng3_v33.zip.* filter=lfs diff=lfs merge=lfs -text
+3Guofeng3_v33.safetensors filter=lfs diff=lfs merge=lfs -text

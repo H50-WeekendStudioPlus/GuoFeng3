@@ -1,0 +1,22 @@
+一个中国华丽古风风格模型，也可以说是一个古风游戏角色模型，具有2.5D的质感。此版本是基于3.2的一次较大的更新与改进，可以适配full body，即使你的tag不太好，模型也会对画面进行自动修改，不过因此模型出的脸会比较雷同。
+
+
+建议的设置
+采样步数：30或50
+采样器：DPM++ SDE Karras
+VAE：vae-ft-mse-840000
+
+正向提示词：
+best quality, masterpiece, highres, 1girl,china dress,Beautiful face
+
+反向提示词：
+NSFW, lowres,bad anatomy,bad hands, text, error, missing fingers,extra digit, fewer digits, cropped, worstquality, low quality, normal quality,jpegartifacts,signature, watermark, username,blurry,bad feet
+
+更好的负面词：
+(((simple background))),monochrome ,lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, lowres, bad anatomy, bad hands, text, error, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, ugly,pregnant,vore,duplicate,morbid,mut ilated,tran nsexual, hermaphrodite,long neck,mutated hands,poorly drawn hands,poorly drawn face,mutation,deformed,blurry,bad anatomy,bad proportions,malformed limbs,extra limbs,cloned face,disfigured,gross proportions, (((missing arms))),(((missing legs))), (((extra arms))),(((extra legs))),pubic hair, plump,bad legs,error legs,username,blurry,bad feet
+
+如果想元素更丰富，可以添加下方关键词
+Beautiful face,
+hair ornament, solo,looking at viewer,smile,closed mouth,lips
+china dress,dress,hair ornament, necklace, jewelry, long hair, earrings, chinese clothes,
+architecture,east asian architecture,building,outdoors,rooftop,city,cityscape
